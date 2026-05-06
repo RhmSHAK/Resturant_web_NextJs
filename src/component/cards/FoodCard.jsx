@@ -1,5 +1,6 @@
 import Link from "next/link";
 import React from "react";
+import CardButton from "../button/CardButton";
 
 const FoodCard = ({ food }) => {
   const { title, foodImg, price, category,id } = food;
@@ -29,12 +30,7 @@ const FoodCard = ({ food }) => {
 
         {/* Buttons */}
         <div className="flex gap-2 mt-4">
-          <button
-            // onClick={() => onAddToCart(food)}
-            className="flex-1 bg-green-500 text-white py-2 rounded-lg hover:bg-green-600 transition"
-          >
-            Add to Cart
-          </button>
+         <CardButton food={food}></CardButton>
 
           <Link
             // onClick={() => onViewDetails(food)}
